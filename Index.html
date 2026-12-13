@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Your Name</title>
+<meta name="description" content="Short description of you and what you make.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f4f7;--ink:#161d27;--mute:#566273;--line:#c9d0da;--accent:#2f4bff;--hover:#ffe14d}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141b;--ink:#e9edf2;--mute:#9aa7b8;--line:#2a3441;--accent:#9db0ff;--hover:#4a3f00}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-optical-sizing:auto;font-size:1.0625rem;line-height:1.6}
+main{max-width:46rem;margin:0 auto;padding:clamp(2rem,8vw,5rem) clamp(1.25rem,5vw,2rem) 3rem}
+h1{margin:0;font-size:clamp(3rem,15vw,7.5rem);line-height:.92;letter-spacing:-.035em;font-weight:800}
+h1::after{content:"";display:block;width:min(45%,11rem);height:.6rem;margin-top:1.4rem;background:var(--accent)}
+.lead{max-width:34rem;margin:1.75rem 0 0;font-size:1.3rem;line-height:1.45}
+h2{margin:4rem 0 .5rem;font-size:1.1rem;font-weight:600;color:var(--mute)}
+.work a{display:grid;gap:.15rem 2rem;padding:1.1rem .5rem;margin:0 -.5rem;border-top:1px solid var(--line);color:inherit;text-decoration:none;transition:background-color .15s}
+.work a:last-child{border-bottom:1px solid var(--line)}
+.work a:hover{background:var(--hover)}
+.work h3{margin:0;font-size:1.25rem;font-weight:600}
+.work p{margin:0;color:var(--mute)}
+.work a:hover p{color:var(--ink)}
+@media (min-width:40rem){.work a{grid-template-columns:14rem 1fr;align-items:baseline}}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin:1rem 0 0;padding:0;list-style:none}
+.links a{font-size:1.25rem;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:.2rem;text-underline-offset:.3rem}
+.links a:hover{background:var(--hover)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+footer{margin-top:5rem;color:var(--mute);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<!-- EDIT 1: your name and a one-line intro -->
+<h1>Your Name</h1>
+<p class="lead">I make [what you make] for [who it's for]. Replace this line with one plain sentence about you.</p>
+
+<!-- EDIT 2: your projects. Copy one <a>...</a> block to add more, delete one to remove it. -->
+<h2>What I make</h2>
+<div class="work">
+  <a href="#">
+    <h3>Project one</h3>
+    <p>One sentence about what it is and why it's worth a look.</p>
+  </a>
+  <a href="#">
+    <h3>Project two</h3>
+    <p>One sentence about what it is and why it's worth a look.</p>
+  </a>
+  <a href="#">
+    <h3>Project three</h3>
+    <p>One sentence about what it is and why it's worth a look.</p>
+  </a>
+</div>
+
+<!-- EDIT 3: your links. Change the address inside href="..." and the visible word. -->
+<h2>Find me</h2>
+<ul class="links">
+  <li><a href="https://youtube.com/@yourchannel">YouTube</a></li>
+  <li><a href="https://instagram.com/yourname">Instagram</a></li>
+  <li><a href="mailto:you@example.com">Email</a></li>
+</ul>
+
+<footer>
+  <!-- EDIT 4: your name in the footer -->
+  &copy; <span id="y">2026</span> Your Name
+</footer>
+
+</main>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>
